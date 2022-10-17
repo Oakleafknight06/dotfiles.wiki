@@ -1,4 +1,4 @@
-# Keybinds
+## Keybinds
 
 List keybinds for Gnome \
 (Is this part of the dotfiles? perhaps this area could have explaination) \
